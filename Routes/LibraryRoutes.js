@@ -1,0 +1,10 @@
+const express=require('express')
+const router=express.Router()
+const LibraryController=require('../Controller/LibraryController')
+router.get('/',LibraryController.getBook)
+router.get('/:id',LibraryController.getBookDetails)
+router.post('/',LibraryController.addBooks)
+router.put('/:id',LibraryController.editBooks)
+router.patch('/:id',LibraryController.editBooksPartially)
+router.delete('/:id',LibraryController.deleteBooks)
+module.exports=router
